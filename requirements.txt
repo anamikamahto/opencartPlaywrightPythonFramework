@@ -1,0 +1,14 @@
+pytest
+playwright
+pytest-xdist
+pytest-html
+allure-pytest
+pytest-rerunfailures
+openpyxl
+Faker
+python-slugify
+# pip install -r requirements.txt
+# to install the dependencies listed in this file,
+#you can use the following command in your terminal or command prompt:
+#once you have this file in your project root, install all the dependencies in one go:
+# pip install -r requirements.txt
