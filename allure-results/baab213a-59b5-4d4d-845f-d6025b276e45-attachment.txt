@@ -1,0 +1,16 @@
+[OK] Starting browser: chromium
+[OK] Headless mode: False (headed=True)
+[INFO] Navigating to: https://naveenautomationlabs.com/opencart
+[TRACE] Tracing enabled - capturing screenshots and actions
+✅ Registration completed successfully!
+✅ Logout completed successfully!
+✅ Login completed successfully!
+✅ Product added to cart successfully!
+['MacBook', 'MacBook Air']
+✅ Shopping cart verification completed!
+2
+2
+✅ Products removed from cart successfully!
+[RESULT] Test 'test_end_to_end' result: [PASS]
+[SAVE] Trace saved: reports/traces/test_end_to_end_trace.zip
+[CLEANUP] Closing browser context and stopping Playwright...

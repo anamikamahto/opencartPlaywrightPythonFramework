@@ -27,10 +27,10 @@ def test_valid_Login(page):
     my_account_page=MyAccountPage(page)
     home_page.click_my_account()
     home_page.click_login()
-    login_page.set_email(Config.email)
+    login_page.set_email(Config.email2)
     login_page.set_password(Config.password)
     login_page.click_login()
-    time.sleep(3)
+    page.wait_for_timeout(3000)
 
     expect(my_account_page.get_my_account_page_heading()).to_be_visible(timeout=3000)
 

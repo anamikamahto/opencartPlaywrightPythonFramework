@@ -12,7 +12,7 @@ def test_user_logout(page):
     logout_page = LogoutPage(page)
     home_page.click_my_account()
     home_page.click_login()
-    login_page.login(Config.email, Config.password)
+    login_page.login(Config.email2, Config.password)
     expect(my_account_page.get_my_account_page_heading()).to_be_visible(timeout=3000)
     logout_page = my_account_page.click_logout()
     expect(logout_page.get_continue_button()).to_be_visible(timeout=3000)

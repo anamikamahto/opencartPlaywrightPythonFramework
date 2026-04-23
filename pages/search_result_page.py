@@ -7,7 +7,8 @@ class SearchResultPage:
         self.search_page_header = page.locator("#content h1", has_text="Search -")
         #self.search_page_header = page.locator("#content h1:has-text('Search - ')")
         #self.searched_products = page.locator("h4 > a") # this locator just has list of products name
-        self.searched_products = page.locator("div.product-layout")
+        self.searched_products = page.locator("div.product-thumb div div h4 a")
+        self.searched_products_add_to_cart = page.locator("div.product-thumb")
         self.searched_products_not_found = page.locator("div p:has-text('There is no product "
                                                         "that matches the search criteria.')")
 
@@ -74,8 +75,8 @@ class SearchResultPage:
     def add_products_to_cart(self, product_names: list):
         added = []
 
-        for i in range(self.searched_products.count()):
-            product = self.searched_products.nth(i)
+        for i in range(self.searched_products_add_to_cart.count()):
+            product = self.searched_products_add_to_cart.nth(i)
             name = product.locator(".caption a").inner_text().strip()
 
             if name in product_names:

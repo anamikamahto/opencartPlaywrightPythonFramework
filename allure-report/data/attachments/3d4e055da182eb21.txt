@@ -1,0 +1,12 @@
+[OK] Starting browser: chromium
+[OK] Headless mode: False (headed=True)
+[INFO] Navigating to: https://naveenautomationlabs.com/opencart
+[TRACE] Tracing enabled - capturing screenshots and actions
+['MacBook', 'MacBook Air', 'MacBook Pro']
+type(product_found): <class 'list'>
+product found: MacBook
+product found: MacBook Air
+product found: MacBook Pro
+[RESULT] Test 'test_product_search' result: [PASS]
+[SAVE] Trace saved: reports/traces/test_product_search_trace.zip
+[CLEANUP] Closing browser context and stopping Playwright...

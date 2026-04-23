@@ -1,6 +1,6 @@
 class Config:
-    email= "abc@gmail.com" #"pavanol@abc.com"
-    password= "123456" #"test@123"
+    email= "abc@gmail.com"
+    password= "123456"
 
     invalid_email="pavanol123@abc.com"
     invalid_password="test@123xyz"
