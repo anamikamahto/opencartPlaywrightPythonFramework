@@ -43,19 +43,19 @@ def test_end_to_end(page):
     registration_page.click_continue()
     expect(registration_page.get_confirmation_msg()).to_contain_text("Your Account Has Been Created!")
     expect(page).to_have_title("Your Account Has Been Created!")
-    print("✅ Registration completed successfully!")
+    print("Registration completed successfully!")
     #2.Logout from the account
     my_account_page.click_logout()
     expect(logout_page.get_logout_message()).to_be_visible(timeout=3000)
     logout_page.click_continue()
     expect(page).to_have_title("Your Store")
-    print("✅ Logout completed successfully!")
+    print("Logout completed successfully!")
 
     #3.Login the account
     home_page.click_my_account()
     home_page.click_login()
     login_page.login(Config.email2, Config.password)
-    print("✅ Login completed successfully!")
+    print("Login completed successfully!")
 
     #4.Search the product and add it to the cart
     home_page.enter_product(Config.product_name)
@@ -63,18 +63,18 @@ def test_end_to_end(page):
     search_page.add_products_to_cart(Config.product_names)
     expect(home_page.get_confirmation_message()).to_be_visible(timeout=3000)
     page.wait_for_timeout(4000)
-    print("✅ Product added to cart successfully!")
+    print("Product added to cart successfully!")
 
     # 5. Validate the name of the added products in the shopping cart
     home_page.click_shopping_cart()
     products = shopping_cart_page.get_product_names().all_inner_texts()
     print(products)
     assert sorted(products) == sorted(Config.product_names)
-    print("✅ Shopping cart verification completed!")
+    print("Shopping cart verification completed!")
 
     # remove the product from the shopping cart
     shopping_cart_page.remove_all_products()
-    print("✅ Products removed from cart successfully!")
+    print("Products removed from cart successfully!")
     page.wait_for_timeout(10000)
 
 
